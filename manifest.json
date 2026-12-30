@@ -1,0 +1,9 @@
+{
+    "id":  "frontmatter-scout",
+    "name":  "Frontmatter Scout",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find Markdown notes without YAML frontmatter.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false,
+    "version":  "0.1.0"
+}
